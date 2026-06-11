@@ -71,9 +71,6 @@ Contact eagpatipanput063@gmail.com Tel 0910583081
 ### สิ่งที่ฉันยังต้องเรียนรู้เอง
 - วิธีการ Prompt
 
-### ผลลัพย์
-![Infographic](GENZ.png)
-
 ---
 
 ## 🧰 Developer Tools I Used
