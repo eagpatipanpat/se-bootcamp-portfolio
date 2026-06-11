@@ -38,7 +38,7 @@
 - ได้เรียนรู้เกี่ยวกับการใช้ Ai และ Github 
 
 ### Day 05: GitHub and Developer Tools
-- Coming soon
+- 
 
 ---
 
@@ -61,7 +61,7 @@
 ### Prompt ที่ฉันใช้
 ```text
 ขอแต่งตั้งให้คุณเป็นนักออกแบบ infographic มืออาชีพ,
-ให้ทำ infographic แนวนอน โดยใช้ธีมที่เกี่ยวกับ Technology สีน้ำเงิน โดยให้นายคนนี้ชื่อ เอกปฏิภาณพัฒน์ อุ่นธง จบมาจาก วิทยาลัยเทคนิคลำพูน สิ่งที่สนใจ Programming,Ai,Vr,Webapp 
+ให้ทำ infographic แนวนอน โดยใช้ธีมที่เกี่ยวกับ Technology สีน้ำเงิน โดยให้นายคนนี้ชื่อ เอกปฏิภาณพัฒน์ อุ่นธง จบมาจาก วิทยาลัยเทคนิคลำพูน สิ่งที่สนใจ Programming,Automation,Vr,Webapp 
 Contact eagpatipanput063@gmail.com Tel 0910583081
 ```
 
@@ -70,6 +70,9 @@ Contact eagpatipanput063@gmail.com Tel 0910583081
 
 ### สิ่งที่ฉันยังต้องเรียนรู้เอง
 - วิธีการ Prompt
+
+### ผลลัพย์
+![Infographic](GENZ.png)
 
 ---
 
@@ -138,5 +141,5 @@ git push -u origin main
 ## 🔗 Repository Link
 
 ```text
-https://github.com/USERNAME/se-bootcamp-portfolio
+https://github.com/eagpatipanpat/se-bootcamp-portfolio
 ```
